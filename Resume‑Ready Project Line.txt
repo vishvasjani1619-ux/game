@@ -1,0 +1,1 @@
+Analyzed large‑scale gaming event and revenue data using Python and SQL with a big‑data‑ready schema to extract player engagement and monetization insights.

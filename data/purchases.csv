@@ -1,0 +1,4 @@
+purchase_id,player_id,game_id,amount,purchase_date
+1,1,101,499,2024-02-01
+2,2,102,999,2024-02-01
+3,4,103,299,2024-02-01
